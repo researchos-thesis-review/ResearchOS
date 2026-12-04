@@ -1,0 +1,9 @@
+streamlit
+google-genai
+python-dotenv
+pypdf
+pandas
+numpy
+requests
+google-api-python-client
+google-auth
